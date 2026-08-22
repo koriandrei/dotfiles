@@ -1,0 +1,11 @@
+[ExtractDialog]
+3440x1440 screen: Height=715
+3440x1440 screen: Width=2016
+DirHistory[$e]=$HOME/Downloads/,$HOME/Music/
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[MainWindow]
+StatusBar=Disabled

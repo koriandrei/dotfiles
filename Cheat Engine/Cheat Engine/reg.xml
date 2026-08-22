@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XMLReg>
+  <Key Name="HKEY_CURRENT_USER">
+    <Key Name="Software">
+      <Key Name="Cheat Engine">
+        <Value Name="Init" Type="2">123</Value>
+        <Key Name="Hexview"/>
+        <Key Name="MonoExtension">
+          <Value Name="EnableUsesMonoOptionOnAttach" Type="1">1</Value>
+        </Key>
+        <Key Name="VersionCheck"/>
+        <Key Name="dotnetinfo"/>
+        <Key Name="AITOOLS"/>
+        <Key Name="AI Tools">
+          <Value Name="EnableAITools" Type="1">1</Value>
+        </Key>
+        <Value Name="First Time User" Type="1">0</Value>
+        <Key Name="Window Positions 96">
+          <Value Name="frmSelectionList Position" Type="2">14020000CD050000D50100005C010000</Value>
+          <Value Name="frmLuaEngine Position" Type="2">C30100000D050000560300009F010000C500000001000000010000000100000000000000</Value>
+          <Value Name="ProcessWindow Position" Type="2">130200002A0600001B01000013020000010000000000000000000000</Value>
+          <Value Name="Comments Position" Type="2">4F020000100600004F01000001010000</Value>
+          <Value Name="AdvancedOptions Position" Type="2">380200009B050000390200002F010000</Value>
+          <Value Name="MainForm Position" Type="2">640100002B050000190300001C03000028000000A0000000850000004E000000102700000B0200007B000000</Value>
+          <Value Name="frmLuaTableScript Position" Type="2">33020000E0050000AF01000039010000</Value>
+        </Key>
+        <Value Name="LuaEngine.showOnPrint" Type="1">1</Value>
+        <Key Name="Ignored Exceptions"/>
+        <Value Name="Last Rounding Type" Type="1">0</Value>
+      </Key>
+    </Key>
+    <Key Name="Cookies"/>
+  </Key>
+</XMLReg>

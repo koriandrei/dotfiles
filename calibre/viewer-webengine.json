@@ -1,0 +1,133 @@
+{
+  "geometry-of-main_window_geometry": {
+    "frame_geometry": {
+      "height": 960,
+      "width": 1146,
+      "x": 0,
+      "y": 0
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 960,
+      "width": 1146,
+      "x": 0,
+      "y": 0
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 960,
+      "width": 1146,
+      "x": 0,
+      "y": 0
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAAAAAAAAAAABHkAAAO/AAAAAAAAAAAAAAR5AAADvwAAAAAAAAAADXAAAAAAAAAAAAAABHkAAAO/"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 1440,
+        "width": 3440,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Iiyama North America",
+      "model": "PL3461WQ",
+      "name": "DP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 1440,
+        "width": 3440
+      },
+      "virtual_geometry": {
+        "height": 1440,
+        "width": 3440,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "main_window_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAH9AAAAAgAAAAAAAAAAAAAAAPwCAAAAAvsAAAAQAHQAbwBjAC0AZABvAGMAawAAAAAA/////wAAAIoA////+wAAABYAcwBlAGEAcgBjAGgALQBkAG8AYwBrAAAAAAD/////AAAAmgD///8AAAABAAAAAAAAAAD8AgAAAAT7AAAAFgBsAG8AbwBrAHUAcAAtAGQAbwBjAGsAAAAAAP////8AAAChAP////sAAAAcAGIAbwBvAGsAbQBhAHIAawBzAC0AZABvAGMAawAAAAAA/////wAAAPIA////+wAAABwAaQBuAHMAcABlAGMAdABvAHIALQBkAG8AYwBrAAAAAAD/////AAAAFAD////7AAAAHgBoAGkAZwBoAGwAaQBnAGgAdABzAC0AZABvAGMAawAAAAAA/////wAAANcA////AAAEegAAA8AAAAAEAAAABAAAAAgAAAAI/AAAAAEAAAAAAAAAAQAAAB4AYQBjAHQAaQBvAG4AcwBfAHQAbwBvAGwAYgBhAHICAAAAAP////8AAAAAAAAAAA=="
+  },
+  "old_prefs_migrated": true,
+  "session_data": {
+    "controls_help_shown_count": 2,
+    "standalone_font_settings": {},
+    "standalone_misc_settings": {
+      "remember_last_read": true,
+      "remember_window_geometry": false,
+      "save_annotations_in_ebook": true,
+      "singleinstance": false
+    },
+    "standalone_recently_opened": [
+      {
+        "authors": [
+          "Cuttlefish That Loves Diving"
+        ],
+        "key": "/home/dk-admin/Calibre Library/Cuttlefish That Loves Diving/Lord of the Mysteries (6)/Lord of the Mysteries - Cuttlefish That Loves Diving.epub",
+        "pathtoebook": "/home/dk-admin/Calibre Library/Cuttlefish That Loves Diving/Lord of the Mysteries (6)/Lord of the Mysteries - Cuttlefish That Loves Diving.epub",
+        "timestamp": "2026-08-12T20:28:40.829Z",
+        "title": "Lord of the Mysteries"
+      },
+      {
+        "authors": [
+          "Melody Beattie"
+        ],
+        "key": "/home/dk-admin/Calibre Library/Melody Beattie/Codependent No More (20)/Codependent No More - Melody Beattie.epub",
+        "pathtoebook": "/home/dk-admin/Calibre Library/Melody Beattie/Codependent No More (20)/Codependent No More - Melody Beattie.epub",
+        "timestamp": "2026-08-12T20:28:12.723Z",
+        "title": "Codependent No More"
+      },
+      {
+        "authors": [
+          "AsleepBySeven"
+        ],
+        "key": "/home/dk-admin/Calibre Library/AsleepBySeven/Understudy in the Audience (21)/Understudy in the Audience - AsleepBySeven.epub",
+        "pathtoebook": "/home/dk-admin/Calibre Library/AsleepBySeven/Understudy in the Audience (21)/Understudy in the Audience - AsleepBySeven.epub",
+        "timestamp": "2026-08-12T20:28:02.067Z",
+        "title": "Understudy in the Audience"
+      },
+      {
+        "authors": [
+          "Bombardieri MSW LICSW, Merle"
+        ],
+        "key": "/home/dk-admin/Calibre Library/Bombardieri MSW LICSW, Merle/The Baby Decision_ How to Make the Most Important Choice of Your Life (19)/The Baby Decision_ How to Make the Most Im - Bombardieri MSW LICSW, Merle.epub",
+        "pathtoebook": "/home/dk-admin/Calibre Library/Bombardieri MSW LICSW, Merle/The Baby Decision_ How to Make the Most Important Choice of Your Life (19)/The Baby Decision_ How to Make the Most Im - Bombardieri MSW LICSW, Merle.epub",
+        "timestamp": "2026-08-12T20:26:11.252Z",
+        "title": "The Baby Decision: How to Make the Most Important Choice of Your Life"
+      },
+      {
+        "authors": [
+          "Mira Kirshenbaum"
+        ],
+        "key": "/home/dk-admin/Calibre Library/Mira Kirshenbaum/Too Good to Leave, Too Bad to Stay_ A Step-by-Step Guide to Help You Decide Whether to Stay In o (7)/Too Good to Leave, Too Bad to Stay_ A Step - Mira Kirshenbaum.epub",
+        "pathtoebook": "/home/dk-admin/Calibre Library/Mira Kirshenbaum/Too Good to Leave, Too Bad to Stay_ A Step-by-Step Guide to Help You Decide Whether to Stay In o (7)/Too Good to Leave, Too Bad to Stay_ A Step - Mira Kirshenbaum.epub",
+        "timestamp": "2026-07-22T17:09:57.947Z",
+        "title": "Too Good to Leave, Too Bad to Stay: A Step-by-Step Guide to Help You Decide Whether to Stay In or Get Out of Your Relationship"
+      },
+      {
+        "authors": [
+          "Cuttlefish That Loves Diving"
+        ],
+        "key": "/home/dk-admin/Downloads/Lord.of.the.Mysteries.-.Webnovel.Legacy.epub",
+        "pathtoebook": "/home/dk-admin/Downloads/Lord.of.the.Mysteries.-.Webnovel.Legacy.epub",
+        "timestamp": "2026-03-31T13:18:05.543Z",
+        "title": "Lord of the Mysteries"
+      },
+      {
+        "authors": [
+          "Cuttlefish That Loves Diving"
+        ],
+        "key": "/home/dk-admin/Calibre Library/Cuttlefish That Loves Diving/Lord of the Mysteries_ 1-1429 (2)/Lord of the Mysteries_ 1-1429 - Cuttlefish That Loves Diving.epub",
+        "pathtoebook": "/home/dk-admin/Calibre Library/Cuttlefish That Loves Diving/Lord of the Mysteries_ 1-1429 (2)/Lord of the Mysteries_ 1-1429 - Cuttlefish That Loves Diving.epub",
+        "timestamp": "2026-03-15T21:19:21.515Z",
+        "title": "Lord of the Mysteries: 1-1429"
+      }
+    ]
+  }
+}

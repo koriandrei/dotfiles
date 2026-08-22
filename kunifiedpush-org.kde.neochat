@@ -1,0 +1,6 @@
+[Client]
+Description=Receiving notifications for new messages
+Endpoint="https://unifiedpush.kde.org/upezFkYTE3MDAy?up=1"
+Token={2d4f162a-c257-400a-adeb-4fe7e01c92b1}
+VapidPublicKey=
+VapidRequired=false

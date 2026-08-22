@@ -1,0 +1,8 @@
+[Libinput][1133][50504][Logitech USB Receiver Mouse]
+PointerAcceleration=0.780
+PointerAccelerationProfile=2
+
+[Libinput][2522][62995][COMPANY USB Device]
+PointerAcceleration=0.800
+PointerAccelerationProfile=1
+ScrollMethod=0

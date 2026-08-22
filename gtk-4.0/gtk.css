@@ -1,0 +1,17 @@
+@import 'colors.css';
+
+@binding-set alt-arrow-word
+{
+  bind "<alt>Right" { "move-cursor" (words, 1, 0) };
+  bind "<alt>Left" { "move-cursor" (words, -1, 0) };
+}
+
+entry
+{
+  -gtk-key-bindings: alt-arrow-word;
+}
+
+textview
+{
+  -gtk-key-bindings: alt-arrow-word;
+}

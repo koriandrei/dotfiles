@@ -1,0 +1,8 @@
+[Added Associations]
+application/pdf=org.mozilla.firefox.desktop;
+
+[Default Applications]
+application/pdf=org.mozilla.firefox.desktop;
+application/uproject=com.epicgames.UnrealEngineEditor.desktop
+x-scheme-handler/nxm=mo2lint_nxm-handler.desktop
+x-scheme-handler/obsidian=obsidian.desktop

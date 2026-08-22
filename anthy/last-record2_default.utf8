@@ -1,0 +1,6 @@
+ADD "PREDICTION" S"かな" N1773423366 S"かな"
+ADD "CAND_HISTORY" S"かな" S"かな"
+ADD "CAND_HISTORY" S"かな" S"かな"
+ADD "PREDICTION" S"きんようび" N1773423384 S"キンヨウビ"
+ADD "UNKNOWN_WORD" S"きんようび" S"キンヨウビ"
+ADD "CAND_HISTORY" S"きんようび" S"キンヨウビ"

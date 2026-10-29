@@ -15,3 +15,5 @@ textview
 {
   -gtk-key-bindings: alt-arrow-word;
 }
+
+@import url("noctalia.css");
